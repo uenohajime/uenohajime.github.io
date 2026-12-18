@@ -12,8 +12,8 @@ google_analytics:
 nav:
   - Home: 'index.md'
   - 'アプリケーション開発':
-    - 'Terraform を活用した IaC': 'developments/iac-terraform'
+    - 'Terraform を活用した IaC': 'developments/iac-terraform/index.md'
   - 'GitHub Actions':
     - 'MkDocs 自動デプロイ': 'github-actions/mkdocs.md'
   - 'Azure ハンズオン':
-    - 'App Service (.NET Core) + SQL Server': 'azure-handson/appservice-sqlserver'
+    - 'App Service (.NET Core) + SQL Server': 'azure-handson/appservice-sqlserver/index.md'
