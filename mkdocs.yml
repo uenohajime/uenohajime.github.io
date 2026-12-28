@@ -5,9 +5,10 @@ site_author: Hajime Ueno
 theme:
   name: material
   language: ja
-google_analytics:
-  - UA-98970296-3
-  - auto
+extra:
+  analytics:
+    provider: google
+    property: UA-98970296-3
 
 nav:
   - Home: 'index.md'
