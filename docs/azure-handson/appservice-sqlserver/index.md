@@ -315,7 +315,7 @@ git push azure master
 
 ## スライド
 
-* [スライド (パスワード付き)](../../../pdf/AppService-NET-SQL-DB.zip)
+* [スライド (パスワード付き)](../../pdf/AppService-NET-SQL-DB.zip)
 
 ## 変更履歴
 
