@@ -5,15 +5,16 @@ site_author: Hajime Ueno
 theme:
   name: material
   language: ja
-google_analytics:
-  - UA-98970296-3
-  - auto
+extra:
+  analytics:
+    provider: google
+    property: UA-98970296-3
 
 nav:
   - Home: 'index.md'
   - 'アプリケーション開発':
-    - 'Terraform を活用した IaC': 'developments/iac-terraform'
+    - 'Terraform を活用した IaC': 'developments/iac-terraform/index.md'
   - 'GitHub Actions':
     - 'MkDocs 自動デプロイ': 'github-actions/mkdocs.md'
   - 'Azure ハンズオン':
-    - 'App Service (.NET Core) + SQL Server': 'azure-handson/appservice-sqlserver'
+    - 'App Service (.NET Core) + SQL Server': 'azure-handson/appservice-sqlserver/index.md'
